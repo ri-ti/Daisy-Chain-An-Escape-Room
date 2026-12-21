@@ -21,8 +21,4 @@ That's it. It's a single file and works offline.
 - `images/` – a few screenshots.
 - `skill/build-escape-room/SKILL.md` – a Claude skill that walks you step by step through planning and building your own escape room in a single HTML file. Add it to Claude as a skill and ask it to help you build an escape room.
 
-## A peek inside
-
-![Notebook preview](images/notebook-preview.png)
-
 Heads up: the specs list the clue answers, so play the game first if you don't want spoilers.
