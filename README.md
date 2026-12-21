@@ -6,6 +6,8 @@ Contains an escape room called Daisy Chain: After Hours that I made with Claude.
 
 ![Daisy Chain: After Hours title screen](images/title-screen.png)
 
+**Spoiler warning:** the specs include the clue answers, so play the game first.
+
 ## How to play
 
 1. Download `game/daisy-chain-after-hours.html`.
@@ -14,8 +16,6 @@ Contains an escape room called Daisy Chain: After Hours that I made with Claude.
 That's it. It's a single file and works offline.
 
 ## What's in here
-
-**Spoiler warning:** the specs include the clue answers, so play the game first.
 
 - `game/` – the playable escape room (one HTML file).
 - `specs/` – the plans the game was built from:
