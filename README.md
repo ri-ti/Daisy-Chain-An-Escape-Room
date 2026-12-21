@@ -15,6 +15,8 @@ That's it. It's a single file and works offline.
 
 ## What's in here
 
+**Spoiler warning:** the specs include the clue answers, so play the game first.
+
 - `game/` – the playable escape room (one HTML file).
 - `specs/` – the plans the game was built from:
   - `concept.md` – how the game works: flow, controls, clues and puzzles.
@@ -22,5 +24,3 @@ That's it. It's a single file and works offline.
   - `design.md` – the look: art style, colors and mood.
 - `images/` – a few screenshots.
 - `skill/build-escape-room/SKILL.md` – a Claude skill that walks you step by step through planning and building your own escape room in a single HTML file. Add it to Claude as a skill and ask it to help you build an escape room.
-
-Heads up: the specs list the clue answers, so play the game first if you don't want spoilers.
