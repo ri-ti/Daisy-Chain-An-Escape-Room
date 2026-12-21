@@ -1,6 +1,8 @@
 # Daisy Chain: After Hours
 
-Contains an escape room called Daisy Chain: After Hours that I made with Claude. It's a one-room build with a female protagonist, fun clues and 3D storybook visuals. Also contains a build-escape-room skill to make your own!
+Contains an escape room called Daisy Chain: After Hours that I made with Claude. It's a one-room build with a female protagonist, fun clues and 3D storybook visuals.
+
+**Also contains a build-escape-room skill to make your own!** [Take a look at the skill](skill/build-escape-room/SKILL.md)
 
 ![Daisy Chain: After Hours title screen](images/title-screen.png)
 
